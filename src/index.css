@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --spa-canvas: #faf4ec;
+    --spa-surface: #ffffff;
+    --spa-sand: #eccea8;
+    --spa-sand-soft: #f5e9d9;
+    --spa-amber: #ff9808;
+    --spa-amber-hover: #e58600;
+    --spa-mauve: #a98585;
+    --spa-mauve-deep: #7a5656;
+    --spa-charcoal: #494848;
+    --spa-charcoal-deep: #343333;
+    --spa-ink: #2f2e2e;
+    --spa-ink-muted: #655f5e;
+    --spa-border: #e4ceb2;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+    color: var(--spa-ink);
+    background-color: var(--spa-canvas);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Hide all scrollbars globally while keeping smooth scrolling active */
+html,
+body,
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}

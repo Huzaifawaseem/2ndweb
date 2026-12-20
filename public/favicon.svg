@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="26" fill="#494848" />
+  <rect x="6" y="6" width="88" height="88" rx="22" stroke="#ECCEA8" stroke-width="1.6" stroke-opacity="0.65" />
+  <!-- Royal Crown -->
+  <path
+    d="M30 40L35 23L44 31L50 18L56 31L65 23L70 40H30Z"
+    stroke="#FF9808"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="35" cy="20" r="2.2" fill="#FF9808" />
+  <circle cx="50" cy="14.5" r="2.7" fill="#FF9808" />
+  <circle cx="65" cy="20" r="2.2" fill="#FF9808" />
+  <!-- Blooming Arena Lotus -->
+  <path
+    d="M50 45C56.5 52 57.5 62 50 71C42.5 62 43.5 52 50 45Z"
+    stroke="#ECCEA8"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M47 69C37 66 30 57 31 48C39 50 45 57 47 69Z"
+    stroke="#A98585"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M53 69C63 66 70 57 69 48C61 50 55 57 53 69Z"
+    stroke="#A98585"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+  <!-- Horizon Curve -->
+  <path
+    d="M27 77C35 74 42 76 50 76C58 76 65 74 73 77"
+    stroke="#FF9808"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+</svg>
